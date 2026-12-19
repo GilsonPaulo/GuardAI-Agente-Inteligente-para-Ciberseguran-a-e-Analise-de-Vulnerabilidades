@@ -36,7 +36,10 @@ A motivação é evitar o comportamento comum de "resposta pronta": em seguranç
 
 ## 🚀 O harness Utilizado foi o Antigravity por já estar baixado devido a aceleração do bootcamp
 
+## Inicie a conversa com um cenário de estudo ou revisão defensiva, por exemplo:
 
+```text
+Tenho um servidor Ubuntu exposto na internet. Não sei por onde começar...
 ```
 
 **Comportamento esperado:** em vez de despejar comandos prontos, o agente aplica a **Etapa 1** da skill e pergunta primeiro o contexto (ambiente, função do servidor, versão do Ubuntu, quem acessa, dados tratados, portas abertas e sinais atuais).
