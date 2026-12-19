@@ -34,20 +34,9 @@ A motivação é evitar o comportamento comum de "resposta pronta": em seguranç
 
 ---
 
-## 🚀 Como rodar o agente no harness
+## 🚀 O harness Utilizado foi o Antigravity por já estar baixado devido a aceleração do bootcamp
 
-1. Clone ou baixe este repositório em sua máquina.
-2. Abra a pasta raiz (a que contém o arquivo `AGENTS.md`) em um harness compatível, como:
-   - **Google Antigravity**
-   - **Claude Code**
-   - **Codex**
-   - **OpenCode**
-   - **Hermes**
-3. O harness carrega automaticamente o `AGENTS.md`, que conecta a persona (`agent/persona.md`), a base de conhecimento (`agent/knowledge/security-basics.md`) e a skill (`skills/vulnerability-analysis/SKILL.md`).
-4. Inicie a conversa com um cenário de estudo ou revisão defensiva, por exemplo:
 
-```text
-Tenho um servidor Ubuntu exposto na internet. Não sei por onde começar...
 ```
 
 **Comportamento esperado:** em vez de despejar comandos prontos, o agente aplica a **Etapa 1** da skill e pergunta primeiro o contexto (ambiente, função do servidor, versão do Ubuntu, quem acessa, dados tratados, portas abertas e sinais atuais).
